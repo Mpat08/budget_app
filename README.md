@@ -10,10 +10,10 @@ No external dependencies required — just Python 3.x and the built-in `math` mo
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/budget-category-manager.git
+git clone https://github.com/Mpat08/budget-app.git
 
 # Navigate into the project folder
-cd budget-category-manager
+cd budget-app
 ```
 
 ---
