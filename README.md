@@ -23,7 +23,7 @@ cd budget-category-manager
 Run the script directly with Python:
 
 ```bash
-python budget_manager.py
+python budget_app.py
 ```
 
 ### `Category` Class
