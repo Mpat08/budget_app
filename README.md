@@ -10,10 +10,10 @@ No external dependencies required — just Python 3.x and the built-in `math` mo
 
 ```bash
 # Clone the repository
-git clone https://github.com/Mpat08/budget-app.git
+git clone https://github.com/Mpat08/budget_app.git
 
 # Navigate into the project folder
-cd budget-app
+cd budget_app
 ```
 
 ---
