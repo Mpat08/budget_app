@@ -65,7 +65,8 @@ Takes a list of `Category` objects and returns a formatted bar chart showing the
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE). You are free to use, copy, modify, and distribute this project as long as the original license and copyright notice are included.
+
 
 ---
 
