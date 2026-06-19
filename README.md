@@ -1,4 +1,4 @@
-# Budget Category Manager
+# Budget App
 
 A Python tool for tracking spending across budget categories. Users can deposit funds, make withdrawals, transfer between categories, and visualize spending percentages through a text-based bar chart. Built to practice object-oriented programming, class design, and string formatting in Python.
 
